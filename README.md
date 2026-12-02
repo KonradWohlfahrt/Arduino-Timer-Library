@@ -1,9 +1,5 @@
-# TIMER LIBRARY README
-Welcome!
-This is my solution for the arduino to create a timer.
-Keep in mind that the oscillator of the arduino is not very preciced and will differ after a few hours.
-Feel free to use it anywere in your projects.
-Cheers, Donut Studio!
+# KONRAD MAKES STUFF TIMER LIBRARY
+Welcome! This library lets you create a timer on different microcontrollers programmed using the Arduino IDE. Keep in mind that the oscillator of some microcontrollers is not very precise and will differ substantially after a few hours or days. Feel free to use it anywere in your projects.
 
 
 ***
@@ -15,9 +11,9 @@ Cheers, Donut Studio!
 
 ***
 # Installation
-1. download the `DonutStudioTimer` folder and extract it into the libraries folder of the Arduino Software
-2. start your arduino ide and open the example sketch at `File/Examples/DonutStudioTimer/TimerTest.ino`
-3. upload the sketch and take a look at the serial monitor
+1. Download the repository, extract the .zip into the libraries folder of the Arduino IDE
+2. Start your Arduino IDE and open the example sketch at `File/Examples/KMSTimer/TimerTest.ino`
+3. Upload the sketch and take a look at the serial monitor
 
 
 ***
@@ -27,7 +23,7 @@ Then you can call functions to start and stop counting or get the elapsed/remain
 Sample code:
 ```cpp
 // include the libraray
-#include <DonutStudioTimer.h>
+#include <KMSTimer.h>
 
 // 00h : 01m : 30s
 Timer t(0, 1, 30);
@@ -65,7 +61,7 @@ SETTINGS
 - `uint8_t getSeconds();` => Returns the seconds.
 - `void setMinutes(uint8_t minutes);` => Sets the minutes of the timer (0 - 59).
 - `uint8_t getMinutes();` => Returns the minutes.
-- `void setHours(uint16_t hours);` => Sets the hours of the timer (0 - 1193).
+- `void setHours(uint16_t hours);` => Sets the hours of the timer (0 - 1192).
 - `uint16_t getHours();` => Returns the hours.
 
 ELAPSED TIME
@@ -85,6 +81,6 @@ REMAINING TIME
 
 ***
 # Credits
-DonutStudioTimer.h - Arduino library for creating a timer with the millis()-function.
-Created by Konrad Wohlfahrt, July 03, 2025.
+KMSTimer.h - Arduino library for creating a timer with the millis()-function.
+Created by Konrad Makes Stuff, December 02, 2026.
 Released into the public domain.

@@ -1,11 +1,11 @@
 /*
-  DonutStudioTimer.h - Arduino library for creating a timer with the millis()-function.
-  Created by Konrad Wohlfahrt, July 03, 2025.
+  KMSTimer.h - Arduino library for creating a timer with the millis()-function.
+  Created by Konrad Makes Stuff, December 02, 2026.
   Released into the public domain.
 */
 
 // include the libraray
-#include <DonutStudioTimer.h>
+#include <KMSTimer.h>
 
 // connect a push button to digital pin 2
 #define BUTTON 2
